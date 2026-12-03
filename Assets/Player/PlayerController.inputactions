@@ -132,6 +132,97 @@
                     "isPartOfComposite": false
                 }
             ]
+        },
+        {
+            "name": "FPTurn",
+            "id": "8e2919eb-4ab6-4d61-9d1c-f8efe6673267",
+            "actions": [
+                {
+                    "name": "FPTurn",
+                    "type": "Value",
+                    "id": "78db09b0-570c-4401-b1dc-dedeb341e246",
+                    "expectedControlType": "Vector2",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true,
+                    "priority": 0
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "2D Vector",
+                    "id": "195fa4d8-d2c9-4c1b-bd62-c71c0ac72ad6",
+                    "path": "2DVector",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "FPTurn",
+                    "isComposite": true,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "Left",
+                    "id": "acae125c-8cf9-4a8e-8dbc-7b6265b0b256",
+                    "path": "<Keyboard>/x",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "FPTurn",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                },
+                {
+                    "name": "Right",
+                    "id": "4ec83770-5fb1-4e5e-97df-3c28209f106d",
+                    "path": "<Keyboard>/v",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "FPTurn",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                }
+            ]
+        },
+        {
+            "name": "FPMove",
+            "id": "4456181a-4cfc-4bf0-b65b-6a3bc61706a6",
+            "actions": [
+                {
+                    "name": "FPMove",
+                    "type": "Value",
+                    "id": "22da26a0-d6ee-4cd1-80e4-859a413cb907",
+                    "expectedControlType": "Vector2",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true,
+                    "priority": 0
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "2D Vector",
+                    "id": "d801e55f-03e3-469f-b2ab-82cc291a7a7b",
+                    "path": "2DVector",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "FPMove",
+                    "isComposite": true,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "Up",
+                    "id": "7939b323-8c89-4088-aab3-c418849ee64b",
+                    "path": "<Keyboard>/c",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "FPMove",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                }
+            ]
         }
     ],
     "controlSchemes": []
