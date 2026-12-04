@@ -32,7 +32,7 @@
                 {
                     "name": "up",
                     "id": "9da2da51-84eb-4807-a83b-00fb2c57197b",
-                    "path": "<Keyboard>/w",
+                    "path": "<Keyboard>/c",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -43,7 +43,7 @@
                 {
                     "name": "down",
                     "id": "edc4769c-448a-40dc-9926-73403af53c86",
-                    "path": "<Keyboard>/s",
+                    "path": "<Keyboard>/z",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -54,7 +54,7 @@
                 {
                     "name": "left",
                     "id": "34dd39bd-ec57-4de6-96db-47d2a1050d2e",
-                    "path": "<Keyboard>/a",
+                    "path": "<Keyboard>/x",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -65,7 +65,7 @@
                 {
                     "name": "right",
                     "id": "7585fbf9-bb5b-4094-aca1-a10dce14def8",
-                    "path": "<Keyboard>/d",
+                    "path": "<Keyboard>/v",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -163,7 +163,7 @@
                 {
                     "name": "Left",
                     "id": "acae125c-8cf9-4a8e-8dbc-7b6265b0b256",
-                    "path": "<Keyboard>/x",
+                    "path": "<Keyboard>/a",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -174,7 +174,7 @@
                 {
                     "name": "Right",
                     "id": "4ec83770-5fb1-4e5e-97df-3c28209f106d",
-                    "path": "<Keyboard>/v",
+                    "path": "<Keyboard>/d",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -214,7 +214,18 @@
                 {
                     "name": "Up",
                     "id": "7939b323-8c89-4088-aab3-c418849ee64b",
-                    "path": "<Keyboard>/c",
+                    "path": "<Keyboard>/w",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "FPMove",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                },
+                {
+                    "name": "down",
+                    "id": "323f5336-2bb8-4152-a527-9212c38bd582",
+                    "path": "<Keyboard>/s",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
