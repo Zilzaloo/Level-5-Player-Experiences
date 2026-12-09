@@ -1,8 +1,14 @@
 // Guard INK file
-// simple and note has a trigger to a custom event somwhere in our game. The custom eventis on the door itself, go see.
+// simple and note has a trigger to a custom event somwhere in our game. The custom event is on the door itself, go see.
 
-Hello there # Speaker: Guard
+Hello there Human, # Speaker: Varaduss
 
-allow me to open the door # Speaker: Guard # trigger: openDoor
+Allow me to open the door # Speaker: Varaduss # trigger: openDoor
 
-OH SHIT ITS UNITY # Speaker: Guard
+OH SHIT ITS UNITY! # Speaker: Varaduss # trigger: StopTalkV # trigger: StartBarV
+
+HOLY SHIT!!! # Speaker: Player
+
+Hey, Its Me, # Speaker: uNItY
+
+Its Unity : ) # Speaker uNItY # trigger: StopBarV
