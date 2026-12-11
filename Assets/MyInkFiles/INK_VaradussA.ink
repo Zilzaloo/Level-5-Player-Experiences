@@ -5,7 +5,7 @@ Hello there Human, # Speaker: Varaduss
 
 Allow me to open the door # Speaker: Varaduss # trigger: openDoor
 
-OH SHIT ITS UNITY! # Speaker: Varaduss # trigger: StopTalkV # trigger: StartBarV
+OH SHIT ITS UNITY! # Speaker: Varaduss # trigger: StopTalkMNPC # trigger: StartBarV
 
 HOLY SHIT!!! # Speaker: Player
 

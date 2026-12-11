@@ -40,7 +40,7 @@ AnimatorStateTransition:
     m_ConditionEvent: IsBarV
     m_EventTreshold: 0
   - m_ConditionMode: 1
-    m_ConditionEvent: IsTalkV
+    m_ConditionEvent: IsTalkMNPC
     m_EventTreshold: 0
   m_DstStateMachine: {fileID: 0}
   m_DstState: {fileID: -7725326197008448130}
@@ -143,7 +143,7 @@ AnimatorController:
   m_Name: VaradussAnim
   serializedVersion: 5
   m_AnimatorParameters:
-  - m_Name: IsTalkV
+  - m_Name: IsTalkMNPC
     m_Type: 4
     m_DefaultFloat: 0
     m_DefaultInt: 0
@@ -177,7 +177,7 @@ AnimatorStateTransition:
   m_Name: 
   m_Conditions:
   - m_ConditionMode: 2
-    m_ConditionEvent: IsTalkV
+    m_ConditionEvent: IsTalkMNPC
     m_EventTreshold: 0
   m_DstStateMachine: {fileID: 0}
   m_DstState: {fileID: 2736213980878886673}
@@ -283,7 +283,7 @@ AnimatorStateTransition:
   m_Name: 
   m_Conditions:
   - m_ConditionMode: 1
-    m_ConditionEvent: IsTalkV
+    m_ConditionEvent: IsTalkMNPC
     m_EventTreshold: 0
   m_DstStateMachine: {fileID: 0}
   m_DstState: {fileID: -7725326197008448130}
